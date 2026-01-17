@@ -1,4 +1,4 @@
-# Project Name: [Toor Nepal]
+# Project Name: [Tour Nepal]
 
 ### Short Description
 
