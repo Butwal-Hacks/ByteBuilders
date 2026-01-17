@@ -1,32 +1,30 @@
-# Project Name: [Insert Name]
+# Project Name: [Toor Nepal]
 
 ### Short Description
 
-A one-sentence summary of what you built.
+"Toor Nepal is a responsive tourism website showcasing Nepal’s destinations, hotels, guides, restaurants, and handicrafts to help travelers plan their trips efficiently."
 
 ### The Problem
 
-What challenge are you solving? (Keep it brief).
+"Travelers in Nepal often struggle to find reliable information about destinations, accommodations, guides, and local experiences in one place."
 
 ### Key Features
 
-* Feature A: Brief description.
-* Feature B: Brief description.
+1.Comprehensive Travel Information – Explore destinations, hotels, tour guides, restaurants, and handicrafts.
+
+2.Responsive Design – Works smoothly on desktop, tablet, and mobile devices.
 
 ### Built With
 
-List the languages, frameworks, or APIs used (e.g., Python, React, Google Cloud).
+html , css and js
 
 ### How to Run
 
-```bash
-# Example commands to get the project started
-npm install
-npm start
-
-```
+Right-click index.html → Open With → choose your browser (Chrome, Edge, Firefox, etc.)
 
 ### Team Members
+### Team Members
 
-* Name 1 (@github_username)
-* Name 2 (@github_username)
+* Krish Bhandari (krishbhandari013) – Solo Project
+
+
